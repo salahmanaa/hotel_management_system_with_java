@@ -1,0 +1,13 @@
+target/
+bin/
+.settings/
+.classpath
+.project
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
